@@ -1,0 +1,151 @@
+\t (00:00:23) allegro 17.4 P001 Windows SPB 64-bit Edition
+\t (00:00:23)     Journal start - Sun Aug 10 21:14:36 2025
+\t (00:00:23)         Host=ASHOK User=ashok Pid=8364 CPUs=8
+\t (00:00:23) CmdLine= C:\Cadence\SPB_17.4\tools\bin\allegro.exe
+\t (00:00:23) 
+   (00:00:23) Loading axlcore.cxt 
+\t (00:00:24) Opening existing design...
+\i (00:00:24) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged DEMO
+\d (00:00:24) Design opened: D:/pcb design/day1/pcb demo/demo/footprints/DEMO.brd
+\i (00:00:24) trapsize 75
+\i (00:00:24) trapsize 77
+\i (00:00:24) trapsize 75
+\i (00:00:24) trapsize 75
+\i (00:00:26) generaledit 
+\i (00:00:28) zoom out 1 
+\i (00:00:28) setwindow pcb
+\i (00:00:28) zoom out 10.668 6.059
+\t (00:00:28) Grids are drawn 0.200, 0.200 apart for enhanced viewing.
+\i (00:00:28) trapsize 150
+\i (00:00:28) zoom out 1 
+\i (00:00:28) setwindow pcb
+\i (00:00:28) zoom out 10.669 6.058
+\t (00:00:28) Grids are drawn 0.400, 0.400 apart for enhanced viewing.
+\i (00:00:28) trapsize 300
+\i (00:00:28) zoom out 1 
+\i (00:00:28) setwindow pcb
+\i (00:00:28) zoom out 10.669 6.059
+\t (00:00:28) Grids are drawn 0.800, 0.800 apart for enhanced viewing.
+\i (00:00:28) trapsize 600
+\i (00:00:29) zoom in 1 
+\i (00:00:29) setwindow pcb
+\i (00:00:29) zoom in 0.370 1.022
+\t (00:00:29) Grids are drawn 0.400, 0.400 apart for enhanced viewing.
+\i (00:00:29) trapsize 300
+\i (00:00:29) zoom in 1 
+\i (00:00:29) setwindow pcb
+\i (00:00:29) zoom in 0.370 1.022
+\t (00:00:29) Grids are drawn 0.200, 0.200 apart for enhanced viewing.
+\i (00:00:29) trapsize 150
+\i (00:00:29) zoom in 1 
+\i (00:00:29) setwindow pcb
+\i (00:00:29) zoom in 0.371 1.023
+\i (00:00:29) trapsize 75
+\i (00:00:29) zoom out 1 
+\i (00:00:29) setwindow pcb
+\i (00:00:29) zoom out 0.401 1.203
+\i (00:00:29) trapsize 150
+\i (00:00:29) zoom out 1 
+\i (00:00:29) setwindow pcb
+\i (00:00:29) zoom out 0.402 1.203
+\t (00:00:29) Grids are drawn 0.400, 0.400 apart for enhanced viewing.
+\i (00:00:29) trapsize 300
+\i (00:00:29) zoom out 1 
+\i (00:00:29) setwindow pcb
+\i (00:00:29) zoom out 0.401 1.204
+\t (00:00:29) Grids are drawn 0.800, 0.800 apart for enhanced viewing.
+\i (00:00:30) trapsize 600
+\i (00:00:30) zoom in 1 
+\i (00:00:30) setwindow pcb
+\i (00:00:30) zoom in 3.608 12.772
+\t (00:00:30) Grids are drawn 0.400, 0.400 apart for enhanced viewing.
+\i (00:00:30) trapsize 300
+\i (00:00:30) zoom in 1 
+\i (00:00:30) setwindow pcb
+\i (00:00:30) zoom in 3.608 12.772
+\t (00:00:30) Grids are drawn 0.200, 0.200 apart for enhanced viewing.
+\i (00:00:30) trapsize 150
+\i (00:00:30) zoom in 1 
+\i (00:00:30) setwindow pcb
+\i (00:00:30) zoom in 3.608 12.772
+\i (00:00:30) trapsize 75
+\i (00:00:31) zoom out 1 
+\i (00:00:31) setwindow pcb
+\i (00:00:31) zoom out 3.608 12.712
+\i (00:00:31) trapsize 150
+\i (00:00:31) zoom out 1 
+\i (00:00:31) setwindow pcb
+\i (00:00:31) zoom out 3.488 12.502
+\t (00:00:31) Grids are drawn 0.400, 0.400 apart for enhanced viewing.
+\i (00:00:31) trapsize 300
+\i (00:00:31) zoom in 1 
+\i (00:00:31) setwindow pcb
+\i (00:00:31) zoom in 2.529 8.846
+\t (00:00:31) Grids are drawn 0.200, 0.200 apart for enhanced viewing.
+\i (00:00:32) trapsize 150
+\i (00:00:35) zoom in 1 
+\i (00:00:35) setwindow pcb
+\i (00:00:35) zoom in 12.182 -1.556
+\i (00:00:35) trapsize 75
+\i (00:00:36) zoom out 1 
+\i (00:00:36) setwindow pcb
+\i (00:00:36) zoom out 11.987 -1.526
+\i (00:00:36) trapsize 150
+\i (00:00:39) zoom in 1 
+\i (00:00:39) setwindow pcb
+\i (00:00:39) zoom in 5.933 14.272
+\i (00:00:39) trapsize 75
+\i (00:00:40) zoom out 1 
+\i (00:00:40) setwindow pcb
+\i (00:00:40) zoom out 7.282 11.559
+\i (00:00:40) trapsize 150
+\i (00:00:42) zoom out 1 
+\i (00:00:42) setwindow pcb
+\i (00:00:42) zoom out 14.206 0.737
+\t (00:00:42) Grids are drawn 0.400, 0.400 apart for enhanced viewing.
+\i (00:00:42) trapsize 300
+\i (00:00:42) zoom out 1 
+\i (00:00:42) setwindow pcb
+\i (00:00:42) zoom out 23.320 1.997
+\t (00:00:42) Grids are drawn 0.800, 0.800 apart for enhanced viewing.
+\i (00:00:42) trapsize 600
+\i (00:00:44) zoom in 1 
+\i (00:00:44) setwindow pcb
+\i (00:00:44) zoom in 6.845 -6.652
+\t (00:00:44) Grids are drawn 0.400, 0.400 apart for enhanced viewing.
+\i (00:00:44) trapsize 300
+\i (00:00:45) zoom in 1 
+\i (00:00:45) setwindow pcb
+\i (00:00:45) zoom in 4.328 3.300
+\t (00:00:45) Grids are drawn 0.200, 0.200 apart for enhanced viewing.
+\i (00:00:45) trapsize 150
+\i (00:00:46) zoom out 1 
+\i (00:00:46) setwindow pcb
+\i (00:00:46) zoom out 4.868 4.499
+\t (00:00:46) Grids are drawn 0.400, 0.400 apart for enhanced viewing.
+\i (00:00:46) trapsize 300
+\i (00:00:46) zoom out 1 
+\i (00:00:46) setwindow pcb
+\i (00:00:46) zoom out 4.868 4.499
+\t (00:00:46) Grids are drawn 0.800, 0.800 apart for enhanced viewing.
+\i (00:00:46) trapsize 600
+\i (00:00:47) zoom in 1 
+\i (00:00:47) setwindow pcb
+\i (00:00:47) zoom in 8.764 13.852
+\t (00:00:47) Grids are drawn 0.400, 0.400 apart for enhanced viewing.
+\i (00:00:47) trapsize 300
+\i (00:00:48) zoom in 1 
+\i (00:00:48) setwindow pcb
+\i (00:00:48) zoom in 6.486 7.317
+\t (00:00:48) Grids are drawn 0.200, 0.200 apart for enhanced viewing.
+\i (00:00:48) trapsize 150
+\i (00:00:50) zoom in 1 
+\i (00:00:50) setwindow pcb
+\i (00:00:50) zoom in 6.486 7.318
+\i (00:00:50) trapsize 75
+\i (00:00:51) zoom out 1 
+\i (00:00:51) setwindow pcb
+\i (00:00:51) zoom out 6.486 7.318
+\i (00:00:51) trapsize 150
+\i (00:41:09) exit 
+\t (00:41:09)     Journal end - Sun Aug 10 21:55:22 2025

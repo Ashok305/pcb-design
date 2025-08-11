@@ -1,0 +1,39 @@
+G04 ================== begin FILE IDENTIFICATION RECORD ==================*
+G04 Layout Name:  D:/pcb design/day1/pcb demo/demo/footprints/DEMO.brd*
+G04 Film Name:    BOTTOMLAYER*
+G04 File Format:  Gerber RS274X*
+G04 File Origin:  Cadence Allegro -unreleased*
+G04 Origin Date:  Mon Aug 11 20:55:00 2025*
+G04 *
+G04 Layer:  VIA CLASS/BOTTOM*
+G04 Layer:  PIN/BOTTOM*
+G04 Layer:  ETCH/BOTTOM*
+G04 Layer:  BOARD GEOMETRY/DESIGN_OUTLINE*
+G04 *
+G04 Offset:    (0.000 0.000)*
+G04 Mirror:    No*
+G04 Mode:      Positive*
+G04 Rotation:  0*
+G04 FullContactRelief:  No*
+G04 UndefLineWidth:     0.000*
+G04 ================== end FILE IDENTIFICATION RECORD ====================*
+%FSLAX25Y25*MOIN*%
+%IR0*IPPOS*OFA0.00000B0.00000*MIA0B0*SFA1.00000B1.00000*%
+%ADD11C,.07874*%
+%ADD10C,.019685*%
+%ADD12C,.015748*%
+G75*
+%LPD*%
+G75*
+G54D10*
+X27165Y7480D03*
+G54D11*
+X43701Y16929D03*
+Y36614D03*
+G54D12*
+G01X27165Y7480D02*
+X42913D01*
+X44488Y9055D01*
+Y16142D01*
+X43701Y16929D01*
+M02*
